@@ -1,0 +1,14 @@
+.env
+.env.*
+!.env.example
+ayarlar.json
+*.sqlite
+*.sqlite-*
+*.sqlite3*
+*.db
+*.log
+.DS_Store
+__pycache__/
+# Retired local Python panel
+/app.py
+/index.html

@@ -1,0 +1,8 @@
+{
+  "ollama_model": "",
+  "smtp_host": "",
+  "smtp_port": 587,
+  "smtp_user": "",
+  "sender": "",
+  "recipient": ""
+}

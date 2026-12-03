@@ -1,0 +1,78 @@
+.fi-body{background:#f5f7fa;color:#192742}
+.fi-topbar{background:#15243e;border-bottom:1px solid #d8dfd8}
+.fi-logo{letter-spacing:-.06em;color:#194d43;font-size:1.65rem}
+.fi-header-heading{font-family:Inter,-apple-system,sans-serif;font-weight:720!important;letter-spacing:-.045em;font-size:clamp(1.95rem,4vw,2.875rem)!important;line-height:1.12!important}
+.seyir{color:#192742;display:grid;gap:1.4rem;font-family:Inter,-apple-system,sans-serif}
+.seyir h2{font-size:1.25rem;font-weight:650;letter-spacing:-.035em}
+.seyir h3,.seyir label,.seyir small,.seyir code,.period-heading{font-size:.85rem}
+.period-heading,.tile-footer,.section-head,.buttons,.project-nav{display:flex;align-items:center;justify-content:space-between;gap:1rem}
+.period-heading{padding-bottom:.8rem;border-bottom:1px solid #cad4cc;color:#52675e}
+.project-grid,.columns,.split{display:grid;gap:1.3rem;grid-template-columns:repeat(3,minmax(0,1fr))}
+.project-tile,.paper{background:#fff;border:1px solid #d7dfe8;border-radius:16px}
+.project-tile{display:flex;flex-direction:column;overflow:hidden;transition:transform .15s,box-shadow .15s}
+.project-tile:hover{transform:translateY(-3px);box-shadow:0 8px 24px #19274214}
+.tile-art{position:relative;height:5.15rem;overflow:hidden;background:var(--wash);color:var(--ink);isolation:isolate}
+.palette-0{--wash:#d8ebe7;--ink:#155c60}
+.palette-1{--wash:#e7e2f3;--ink:#594585}
+.palette-2{--wash:#f3e3d7;--ink:#934b2b}
+.tile-art i,.tile-art b{position:absolute;width:12rem;height:12rem;right:-1.8rem;top:-3.8rem;border:.9rem double currentColor;border-radius:50%;opacity:.17;transform:rotate(32deg)}
+.tile-art b{right:-5rem;top:.4rem}
+.palette-1 .tile-art i,.palette-1 .tile-art b{border-radius:30%}
+.palette-2 .tile-art i,.palette-2 .tile-art b{border-radius:0}
+.project-initial{position:absolute;left:1.35rem;top:50%;transform:translateY(-50%);font:750 1.45rem/1 Inter,-apple-system,sans-serif}
+.tile-copy,.paper{padding:1.4rem}
+.tile-copy h2{font:700 1.55rem/1.2 Inter,-apple-system,sans-serif}
+.tile-copy p{margin:.85rem 0;color:#526279;line-height:1.6;display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical;overflow:hidden}
+.tile-footer{margin-top:auto;border-top:1px solid #e1e6de;padding:1rem 1.4rem;font-size:.86rem;color:var(--ink)}
+.project-nav{justify-content:flex-start;border-bottom:1px solid #cfd9d1;flex-wrap:wrap}
+.project-nav a{padding:.6rem .2rem;color:#53685f}
+.project-nav [aria-current=page]{border-bottom:3px solid #226d59;font-weight:650;color:#174b3d}
+.project-nav .jira{margin-left:auto}
+.split,.columns{grid-template-columns:repeat(2,minmax(0,1fr))}
+.split{margin:1.2rem 0}
+.prose{white-space:pre-wrap;overflow-wrap:anywhere;line-height:1.65}
+.seyir small,.seyir code,.period{color:#526279}
+.seyir summary{cursor:pointer}
+.commit,.editor,.report-line{border-top:1px solid #dce3dc;padding:1rem 0}
+.commit:first-of-type{margin-top:1rem}
+.commit a,.commit code,.report-line small{display:block}
+.commit a,.notice a{text-decoration:underline;text-underline-offset:3px}
+.commit a{margin:.35rem 0}
+.seyir form{display:grid;gap:.85rem}
+.seyir label{display:grid;gap:.28rem;font-weight:600}
+.seyir textarea,.seyir input,.seyir select{background:white;border:1px solid #b9c6bd;border-radius:7px;padding:.55rem .65rem;width:100%;font:inherit}
+.seyir button{background:#205c63;color:white;font-weight:600;padding:.55rem .95rem;border-radius:8px;justify-self:start;cursor:pointer}
+.seyir button:disabled{opacity:.55}
+.seyir .secondary{background:#e4edef;color:#244c40}
+.seyir .buttons{justify-content:flex-start;flex-wrap:wrap}
+.composer form{display:flex;align-items:end;flex-wrap:wrap;margin-top:1rem}
+.editor form,.report-content{margin-top:1rem}
+.paper>h2{margin-bottom:.85rem}
+.report-line{position:relative}
+.report-line summary{padding-right:3rem}
+.report-line summary>span{display:inline-block;vertical-align:middle}
+.report-line .trash{position:absolute;right:0;top:1rem}
+.trash button{background:transparent;color:#9a4439;padding:.45rem}
+.trash button:hover{background:#fff0ed}
+.notice{border-left:3px solid #3f836e;background:#e6f1e9;padding:1rem}
+.empty,.period{padding:.65rem 0}
+.seyir :focus-visible{outline:2px solid #227d68;outline-offset:3px}@media(max-width:780px){.project-grid,.columns,.split{grid-template-columns:1fr}
+.tile-art{height:4.7rem}
+.seyir .paper{padding:1rem}}@media(prefers-reduced-motion:reduce){.project-tile{transition:none}}
+
+.fi-topbar .fi-logo{color:#fff;font:700 1.5rem/1 Inter,-apple-system,sans-serif;letter-spacing:-.05em}
+.fi-logo::before{content:"◒";color:#91d6cf;margin-inline-end:.42em}
+.fi-topbar .fi-topbar-item-label,.fi-topbar .fi-topbar-item-icon,.fi-topbar .fi-icon-btn svg{color:#e4eaf2}
+.fi-topbar .fi-topbar-item-btn:hover,.fi-topbar .fi-active .fi-topbar-item-btn{background:#2b405d}
+.fi-header-heading{color:#192742}
+.seyir h2:has(svg),.project-nav a,.tile-footer .open-project,.composer button{display:inline-flex;align-items:center;gap:.5rem}
+.seyir h2 svg{width:1.3rem;height:1.3rem;flex:none;color:#244960}
+.project-nav svg,.tile-footer svg,.composer button svg{width:1.1rem;height:1.1rem;flex:none}
+.project-nav a{padding:.55rem .8rem;border-radius:7px 7px 0 0}
+.project-nav [aria-current=page]{background:#dcebec;border-color:#205c63;color:#154c52}
+.tile-footer .open-project{color:var(--ink);font-weight:650}
+.seyir summary{color:#244960;font-weight:600}
+
+.columns{align-items:start}
+.overview-list{max-height:35.25rem;overflow-y:auto;overflow-wrap:anywhere;padding-inline-end:.5rem;scrollbar-color:#97a9b7 transparent;scrollbar-width:thin}
+.overview-list .commit:first-child{margin-top:0}
